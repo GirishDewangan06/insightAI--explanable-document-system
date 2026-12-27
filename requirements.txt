@@ -1,0 +1,9 @@
+streamlit>=1.35
+pypdf>=4.2
+sentence-transformers>=3.0
+torch
+numpy==1.26.4
+matplotlib
+lime
+langchain-text-splitters
+langchain-google-genai

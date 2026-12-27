@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: GST LIME Explainability Studio
 colorFrom: indigo
@@ -22,3 +23,6 @@ A Streamlit application for document-grounded GST question answering using Gemin
 ## Interpretation
 
 LIME values show word influence on semantic similarity between the query and generated response. They are not calibrated confidence, factual correctness, or legal advice. Validate important GST matters against official sources.
+=======
+# insightAI--explanable-document-system
+>>>>>>> 435f6f0ad025e507686cd26210b9900b2f5b947e
